@@ -24,22 +24,9 @@ I'm a third-year B.Tech CSE student passionate about full-stack development and 
 - Currently working on expanding my full-stack development portfolio.
 - More projects will be added as development progresses.
 
-## 🧠 Algorithms & Problem Solving
-
-I regularly practice Data Structures and Algorithms to improve my problem-solving and logical thinking skills.
-
-- **C++ DSA:** Practicing core data structures and algorithms.
-- **Java:** Strengthening programming and object-oriented programming concepts.
-
-## 🎯 Current Focus
-
-- Improving full-stack development skills.
-- Building practical React.js and Node.js applications.
-- Strengthening DSA and problem-solving skills.
-- Learning backend architecture and database management.
 
 ## 🤝 Connect With Me
 
 - **GitHub:** [udaysingh07707](https://github.com/udaysingh07707)
-- **LinkedIn:** Add your LinkedIn profile
-- **Email:** Add your email address
+- **LinkedIn:** [Uday Singh](https://www.linkedin.com/in/uday-singh-01b15a321/)
+- **Email:** udaysingh8790@gmail.com
